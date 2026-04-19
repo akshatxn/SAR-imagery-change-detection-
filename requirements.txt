@@ -1,6 +1,5 @@
 streamlit
-plotly
 pandas
-Pillow
 numpy
-streamlit-image-comparison
+Pillow
+plotly
